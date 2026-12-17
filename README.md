@@ -74,8 +74,11 @@
 
     .hero-content h1 {
          font-size: 3.5rem;
-         line-height: 1.2;
-         margin-bottom: 1.5rem;
+         font-weight: 600;
+         border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+         padding-bottom: 10px;
+         max-width: 900px; /* Matches the width of your navbar/content below */
+         margin: 20px auto;
         }
 
      .hero-content h1 span {
